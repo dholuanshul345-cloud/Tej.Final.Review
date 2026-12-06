@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speed Ride - Your Ride, Your Style!</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f8f4;
+            text-align: center;
+            color: #222;
+        }
+        header, nav, footer {
+            background: #124d2b;
+            color: white;
+            padding: 20px;
+        }
+        nav {
+            padding: 12px 20px;
+            background: #0e3d22;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 4px;
+        }
+        nav a:hover {
+            background-color: #c62828;
+        }
+        .page-section {
+            display: none;
+            min-height: 60vh;
+        }
+        .page-section.active {
+            display: block;
+        }
+        .home {
+            background: #dff5e5;
+            padding: 100px 20px;
+        }
+        section {
+            padding: 60px 20px;
+        }
+        h2 {
+            color: #176b3a;
+        }
+        button {
+            background: #176b3a;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        button:hover {
+            background-color: #0d47a1;
+        }
+        .about-img {
+            width: 300px;
+            max-width: 90%;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+        .service-box, .bike {
+            display: inline-block;
+            vertical-align: top;
+            background: white;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 10px;
+            transition: 0.4s;
+        }
+        .service-box {
+            width: 200px;
+            box-shadow: 0 3px 8px #ddd;
+        }
+        .service-box:hover {
+            background: #e3f2ff;
+            transform: scale(1.05);
+        }
+        .bike {
+            width: 250px;
+            box-shadow: 0 2px 8px #bbb;
+        }
+        .bike img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+            transition: 0.4s;
+        }
+        .bike img:hover {
+            transform: scale(1.15);
+        }
+        input, textarea {
+            width: 90%;
+            max-width: 400px;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        footer {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🚲 Speed Ride</h1>
+    <p>Your Ride, Your Style!</p>
+</header>
+
+<nav>
+    <a href="index.html" onclick="showSection('home', event)">Home</a>
+    <a href="about.html" onclick="showSection('about', event)">About Us</a>
+    <a href="products.html" onclick="showSection('products', event)">Product</a>
+    <a href="services.html" onclick="showSection('services', event)">Service</a>
+    <a href="contact.html" onclick="showSection('contact', event)">Contact Us</a>
+</nav>
+
+
+<div id="home" class="page-section active home">
+    <h2>Welcome to Speed Ride</h2>
+    <p>Explore mountain, road, and city bicycles built for everyday comfort and speed.</p>
+    <br>
+    <button onclick="showSection('products', event)">Browse Bicycles</button>
+</div>
+
+
+<div id="about" class="page-section">
+    <section>
+        <h2>About Us</h2>
+        <img src="wallpaper.3.jpg">
+        <p>Speed Ride is a bicycle shop that provides quality bicycles at affordable prices.</p>
+        <p>Our mission is to make cycling easy, healthy and enjoyable.</p>
+        <p>We believe in fitness, safety and protecting the environment.</p>
+    </section>
+</div>
+
+<!-- PRODUCTS SECTION -->
+<div id="products" class="page-section">
+    <section>
+        <h2>Our Bicycles</h2>
+
+        <div class="bike">
+            <img src="mountain.1.jpg">
+            <h3>Mountain Bike</h3>
+            <p>Strong bike for outdoor adventures.</p>
+            <b>Price: ₹45,000</b><br><br>
+            <button onclick="alert('Mountain Bike selected!')">Buy Now</button>
+        </div>
+
+        <div class="bike">
+            <img src="road .2.jpg">
+            <h3>Road Bike</h3>
+            <p>Lightweight bike for fast rides.</p>
+            <b>Price: ₹80,000</b><br><br>
+            <button onclick="alert('Road Bike selected!')">Buy Now</button>
+        </div>
+
+        <div class="bike">
+            <img src="city.3.jpg">
+            <h3>City Bike</h3>
+            <p>Comfortable bike for daily travel.</p>
+            <b>Price: ₹1,50,000</b><br><br>
+            <button onclick="alert('City Bike selected!')">Buy Now</button>
+        </div>
+    </section>
+</div>
+
+<!-- SERVICES SECTION -->
+<div id="services" class="page-section">
+    <section>
+        <h2>Bicycle Service</h2>
+        <p>Keep your bicycle smooth, safe and ready to ride!</p>
+
+        <div class="service-box">
+            <h2>🔧</h2>
+            <h3>General Service</h3>
+            <p>Complete bicycle checking, cleaning and lubrication.</p>
+        </div>
+
+        <div class="service-box">
+            <h2>🛑</h2>
+            <h3>Brake Service</h3>
+            <p>Brake checking, adjustment and repair.</p>
+        </div>
+
+        <div class="service-box">
+            <h2>🚲</h2>
+            <h3>Tyre Replacement</h3>
+            <p>Tyre puncture repair and new tyre fitting.</p>
+        </div>
+
+        <div class="service-box">
+            <h2>⚙️</h2>
+            <h3>Gear Service</h3>
+            <p>Gear adjustment for smooth riding.</p>
+        </div>
+
+        <br><br>
+
+        <button onclick="alert('Thank you! Service booking requested.')">
+            Book Service Now
+        </button>
+    </section>
+</div>
+
+<!-- CONTACT SECTION -->
+<div id="contact" class="page-section">
+    <section>
+        <h2>Contact Us</h2>
+
+        <p>Email: bicycleworld@example.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Address: Main Market, Gujarat, India</p>
+
+        <h3>Send Us a Message</h3>
+
+        <form onsubmit="event.preventDefault(); alert('Thank you for contacting us!'); this.reset();">
+            <input type="text" placeholder="Enter Your Name" required><br>
+            <input type="email" placeholder="Enter Your Email" required><br>
+            <textarea rows="4" placeholder="Enter Your Message" required></textarea><br>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+</div>
+
+<footer>
+    <p>© 2026 Speed Ride | All Rights Reserved</p>
+</footer>
+
+<script>
+    function showSection(sectionId, event) {
+        if (event) event.preventDefault();
+
+        const sections = document.querySelectorAll('.page-section');
+        sections.forEach(sec => sec.classList.remove('active'));
+
+        const target = document.getElementById(sectionId);
+        if (target) {
+            target.classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    }
+</script>
+
+</body>
+</html>
